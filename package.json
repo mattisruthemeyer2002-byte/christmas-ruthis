@@ -1,0 +1,1 @@
+{"name":"christmas-chaos-multiplayer","private":true,"type":"module","dependencies":{"@netlify/blobs":"^10.0.0"},"scripts":{"test":"node test.mjs"}}
